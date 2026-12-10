@@ -175,7 +175,7 @@ dependencies {
     implementation 'androidx.navigation:navigation-ui:2.10.2'
     implementation 'androidx.recyclerview:recyclerview:1.4.0'
     implementation 'androidx.swiperefreshlayout:swiperefreshlayout:1.2.0'
-    implementation 'com.google.oboe:oboe:1.11.0'
+    implementation 'com.google.oboe:oboe:1.11.2'
 }
 
 // We don't even use Kotlin. Why we have to care about it?
